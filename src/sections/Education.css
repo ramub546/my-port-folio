@@ -1,0 +1,51 @@
+.education {
+  padding: 60px 10% 40px;
+  background: linear-gradient(180deg, #020617, #020617cc);
+}
+
+.edu-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.edu-card {
+  background: #020617;
+  border: 1px solid #1e293b;
+  padding: 25px;
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+.edu-card:hover {
+  border-color: #38bdf8;
+  transform: translateY(-5px);
+}
+
+.edu-card h3 {
+  font-size: 1.4rem;
+  color: #38bdf8;
+}
+
+.edu-inst {
+  margin-top: 10px;
+  font-weight: 600;
+}
+
+.edu-year {
+  font-size: 0.95rem;
+  opacity: 0.8;
+  margin: 5px 0;
+}
+
+.edu-score {
+  font-weight: bold;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .education {
+    padding: 60px 8%;
+  }
+}
